@@ -1,5 +1,5 @@
 
-# LLM Coding Challenge – Digit Classification from Audio
+# LLM  – Digit Classification from Audio
 
 <img width="1293" height="587" alt="image" src="https://github.com/user-attachments/assets/64506dc2-6423-4fe9-918d-54cc49d5f6ce" />
 
@@ -120,5 +120,6 @@ audio-classification/
 
 ## Contact
 For questions, reach out via GitHub Issues or email.
+
 
 
